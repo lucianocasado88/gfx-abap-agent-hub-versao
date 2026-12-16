@@ -1,6 +1,6 @@
 {
-  "versao": "v0.13.2",
+  "versao": "v0.14.0",
   "minima": "v0.13.2",
-  "url": "",
-  "notas": ""
+  "url": "https://drive.google.com/drive/folders/0AEKBz713CFnbUk9PVA",
+  "notas": "Aviso de versão nova com bloqueio de versões antigas, download pelo Google Drive e mensagem mais clara quando falta autorização de ADT."
 }
