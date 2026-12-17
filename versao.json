@@ -1,6 +1,7 @@
 {
-  "versao": "v0.16.2",
-  "minima": "v0.16.1",
-  "url": "https://drive.google.com/drive/folders/1x0Fwva93JsEu96x5emHetjQBKlsAB-uj",
-  "notas": "Nome do ambiente aberto para todos, já montado com tipo e mandante e editável, e título do conector do Claude Desktop sem repetir o tipo. Detecção do sistema lê o release na tabela CVERS quando o ADT devolve a lista de componentes vazia, e explica o que pedir ao Basis quando também não consegue."
+  "versao": "v0.17.0",
+  "minima": "v0.16.2",
+  "prazo": "2026-12-19",
+  "url": "https://drive.google.com/drive/folders/117MPdqKq-IE9dpLmYAgnj20wqv9-TiyY",
+  "notas": "Prazo de 2 dias para quem está na versão mínima, com faixa vermelha e bloqueio depois do prazo. Botões Verificar agora e Atualizar agora: o hub baixa a versão nova do Google Drive da GFX com a conta do usuário, confere o pacote, faz backup do banco, troca os arquivos e reinicia. Nome do ambiente liberado para quem não usa o modo avançado."
 }
