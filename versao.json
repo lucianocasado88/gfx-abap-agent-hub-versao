@@ -1,7 +1,7 @@
 {
-  "versao": "v0.18.0",
-  "minima": "v0.17.0",
+  "versao": "v0.18.1",
+  "minima": "v0.18.0",
   "prazo": "2026-12-19",
-  "url": "https://drive.google.com/drive/folders/1KlPvbroCb4SJVMcDGGbZjvmZh7kG5VgO",
-  "notas": "O hub confere a versão nova a cada hora, a cada login com Google e ao abrir o Painel (no máximo a cada 10 minutos), para o aviso e o bloqueio valerem no mesmo dia da release mesmo com o hub aberto há dias."
+  "url": "https://drive.google.com/drive/folders/1pUmKRE6OzQZvTIy6zo2LcI6S25UdwlHT",
+  "notas": "A release passa a enviar o SHA256SUMS.txt ao Google Drive, que o Atualizar agora usa para conferir o pacote. Tela de espera ao abrir o Google no Atualizar agora, para evitar cliques repetidos."
 }
