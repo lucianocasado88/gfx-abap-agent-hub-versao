@@ -1,6 +1,6 @@
 {
-  "versao": "v0.16.0",
-  "minima": "v0.15.0",
-  "url": "https://drive.google.com/drive/folders/1tACygf85tLsBxRAvvO2iqVgE9Mje5lpy",
-  "notas": "Consumo de tokens de IA por projeto, lido dos registros locais do Claude Code e do Codex, com tokens por modelo, branch e sessão, barras por dia e exportação CSV. Custo estimado pelo preço de tabela de cada modelo, em dólar e em reais pela PTAX do dia de uso (Banco Central), sem IOF nem spread. Tabela de preços dos modelos nas Configurações, que o administrador pode sobrescrever. A partir desta versão, cada release sobe a versão mínima para a versão anterior."
+  "versao": "v0.16.1",
+  "minima": "v0.16.0",
+  "url": "https://drive.google.com/drive/folders/1PAHK1hUlhSCvwUhVEO_xEAaEwuYSExPu",
+  "notas": "Atalho Git Projetos GFX no menu, que abre o git interno da GFX em outra aba. Publicação da tabela de preços dos modelos de IA pela release corrigida."
 }
