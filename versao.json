@@ -1,7 +1,7 @@
 {
-  "versao": "v0.17.0",
-  "minima": "v0.16.2",
+  "versao": "v0.18.0",
+  "minima": "v0.17.0",
   "prazo": "2026-12-19",
-  "url": "https://drive.google.com/drive/folders/117MPdqKq-IE9dpLmYAgnj20wqv9-TiyY",
-  "notas": "Prazo de 2 dias para quem está na versão mínima, com faixa vermelha e bloqueio depois do prazo. Botões Verificar agora e Atualizar agora: o hub baixa a versão nova do Google Drive da GFX com a conta do usuário, confere o pacote, faz backup do banco, troca os arquivos e reinicia. Nome do ambiente liberado para quem não usa o modo avançado."
+  "url": "https://drive.google.com/drive/folders/1KlPvbroCb4SJVMcDGGbZjvmZh7kG5VgO",
+  "notas": "O hub confere a versão nova a cada hora, a cada login com Google e ao abrir o Painel (no máximo a cada 10 minutos), para o aviso e o bloqueio valerem no mesmo dia da release mesmo com o hub aberto há dias."
 }
