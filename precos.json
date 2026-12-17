@@ -1,0 +1,234 @@
+{
+  "atualizado": "2026-12-17",
+  "observacao": "US$ por milhão de tokens, preço padrão da API, contexto curto. Claude: cache_escrita é a escrita de 5 minutos e cache_escrita_1h a de 1 hora; Haiku 5.5 com prompt de até 100 mil tokens. OpenAI: sem cobrança separada de escrita de cache (as duas iguais à entrada).",
+  "fontes": [
+    "https://platform.claude.com/docs/en/about-claude/pricing",
+    "https://developers.openai.com/api/docs/pricing"
+  ],
+  "modelos": {
+    "claude-fable-5-2": {
+      "entrada": 8,
+      "saida": 40,
+      "cache_leitura": 0.2,
+      "cache_escrita": 10,
+      "cache_escrita_1h": 16
+    },
+    "claude-fable-5-1": {
+      "entrada": 10,
+      "saida": 50,
+      "cache_leitura": 0.25,
+      "cache_escrita": 12.5,
+      "cache_escrita_1h": 20
+    },
+    "claude-fable-5": {
+      "entrada": 10,
+      "saida": 50,
+      "cache_leitura": 1,
+      "cache_escrita": 12.5,
+      "cache_escrita_1h": 20
+    },
+    "claude-opus-5-5": {
+      "entrada": 4,
+      "saida": 20,
+      "cache_leitura": 0.2,
+      "cache_escrita": 5,
+      "cache_escrita_1h": 8
+    },
+    "claude-opus-5": {
+      "entrada": 5,
+      "saida": 25,
+      "cache_leitura": 0.5,
+      "cache_escrita": 6.25,
+      "cache_escrita_1h": 10
+    },
+    "claude-opus-4-8": {
+      "entrada": 5,
+      "saida": 25,
+      "cache_leitura": 0.5,
+      "cache_escrita": 6.25,
+      "cache_escrita_1h": 10
+    },
+    "claude-opus-4-7": {
+      "entrada": 5,
+      "saida": 25,
+      "cache_leitura": 0.5,
+      "cache_escrita": 6.25,
+      "cache_escrita_1h": 10
+    },
+    "claude-opus-4-6": {
+      "entrada": 5,
+      "saida": 25,
+      "cache_leitura": 0.5,
+      "cache_escrita": 6.25,
+      "cache_escrita_1h": 10
+    },
+    "claude-opus-4-5": {
+      "entrada": 5,
+      "saida": 25,
+      "cache_leitura": 0.5,
+      "cache_escrita": 6.25,
+      "cache_escrita_1h": 10
+    },
+    "claude-sonnet-5-5": {
+      "entrada": 2,
+      "saida": 10,
+      "cache_leitura": 0.1,
+      "cache_escrita": 2.5,
+      "cache_escrita_1h": 4
+    },
+    "claude-sonnet-5": {
+      "entrada": 2,
+      "saida": 10,
+      "cache_leitura": 0.2,
+      "cache_escrita": 2.5,
+      "cache_escrita_1h": 4
+    },
+    "claude-sonnet-4-6": {
+      "entrada": 3,
+      "saida": 15,
+      "cache_leitura": 0.3,
+      "cache_escrita": 3.75,
+      "cache_escrita_1h": 6
+    },
+    "claude-sonnet-4-5": {
+      "entrada": 3,
+      "saida": 15,
+      "cache_leitura": 0.3,
+      "cache_escrita": 3.75,
+      "cache_escrita_1h": 6
+    },
+    "claude-haiku-5-5": {
+      "entrada": 0.1,
+      "saida": 0.5,
+      "cache_leitura": 0.01,
+      "cache_escrita": 0.125,
+      "cache_escrita_1h": 0.2
+    },
+    "claude-haiku-4-5": {
+      "entrada": 1,
+      "saida": 5,
+      "cache_leitura": 0.1,
+      "cache_escrita": 1.25,
+      "cache_escrita_1h": 2
+    },
+    "gpt-6-astra": {
+      "entrada": 10,
+      "saida": 50,
+      "cache_leitura": 1,
+      "cache_escrita": 10,
+      "cache_escrita_1h": 10
+    },
+    "gpt-6-luna": {
+      "entrada": 0.1,
+      "saida": 0.5,
+      "cache_leitura": 0.01,
+      "cache_escrita": 0.1,
+      "cache_escrita_1h": 0.1
+    },
+    "gpt-6-sol": {
+      "entrada": 2,
+      "saida": 10,
+      "cache_leitura": 0.2,
+      "cache_escrita": 2,
+      "cache_escrita_1h": 2
+    },
+    "gpt-6.1-sol": {
+      "entrada": 2,
+      "saida": 10,
+      "cache_leitura": 0.1,
+      "cache_escrita": 2,
+      "cache_escrita_1h": 2
+    },
+    "gpt-6.1-terra": {
+      "entrada": 1,
+      "saida": 5,
+      "cache_leitura": 0.05,
+      "cache_escrita": 1,
+      "cache_escrita_1h": 1
+    },
+    "gpt-6.2-sol": {
+      "entrada": 2,
+      "saida": 10,
+      "cache_leitura": 0.1,
+      "cache_escrita": 2,
+      "cache_escrita_1h": 2
+    },
+    "gpt-6.2-astra": {
+      "entrada": 8,
+      "saida": 40,
+      "cache_leitura": 0.4,
+      "cache_escrita": 8,
+      "cache_escrita_1h": 8
+    },
+    "gpt-6.3-astra": {
+      "entrada": 8,
+      "saida": 40,
+      "cache_leitura": 0.4,
+      "cache_escrita": 8,
+      "cache_escrita_1h": 8
+    },
+    "gpt-5.6-sol": {
+      "entrada": 5,
+      "saida": 30,
+      "cache_leitura": 0.5,
+      "cache_escrita": 5,
+      "cache_escrita_1h": 5
+    },
+    "gpt-5.6-terra": {
+      "entrada": 2,
+      "saida": 12,
+      "cache_leitura": 0.2,
+      "cache_escrita": 2,
+      "cache_escrita_1h": 2
+    },
+    "gpt-5.6-luna": {
+      "entrada": 0.2,
+      "saida": 1.2,
+      "cache_leitura": 0.02,
+      "cache_escrita": 0.2,
+      "cache_escrita_1h": 0.2
+    },
+    "gpt-5.5": {
+      "entrada": 5,
+      "saida": 30,
+      "cache_leitura": 0.5,
+      "cache_escrita": 5,
+      "cache_escrita_1h": 5
+    },
+    "gpt-5.4": {
+      "entrada": 2.5,
+      "saida": 15,
+      "cache_leitura": 0.25,
+      "cache_escrita": 2.5,
+      "cache_escrita_1h": 2.5
+    },
+    "gpt-5.4-mini": {
+      "entrada": 0.75,
+      "saida": 4.5,
+      "cache_leitura": 0.075,
+      "cache_escrita": 0.75,
+      "cache_escrita_1h": 0.75
+    },
+    "gpt-5.3-codex": {
+      "entrada": 1.75,
+      "saida": 14,
+      "cache_leitura": 0.175,
+      "cache_escrita": 1.75,
+      "cache_escrita_1h": 1.75
+    },
+    "gpt-5.2": {
+      "entrada": 1.75,
+      "saida": 14,
+      "cache_leitura": 0.175,
+      "cache_escrita": 1.75,
+      "cache_escrita_1h": 1.75
+    },
+    "gpt-5.1": {
+      "entrada": 1.25,
+      "saida": 10,
+      "cache_leitura": 0.125,
+      "cache_escrita": 1.25,
+      "cache_escrita_1h": 1.25
+    }
+  }
+}
