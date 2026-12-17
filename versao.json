@@ -1,7 +1,7 @@
 {
-  "versao": "v0.18.1",
-  "minima": "v0.18.0",
+  "versao": "v0.18.2",
+  "minima": "v0.18.1",
   "prazo": "2026-12-19",
-  "url": "https://drive.google.com/drive/folders/1pUmKRE6OzQZvTIy6zo2LcI6S25UdwlHT",
-  "notas": "A release passa a enviar o SHA256SUMS.txt ao Google Drive, que o Atualizar agora usa para conferir o pacote. Tela de espera ao abrir o Google no Atualizar agora, para evitar cliques repetidos."
+  "url": "https://drive.google.com/drive/folders/1ZQnrAU4K3WokZJ_5aufncA2g_nacV451",
+  "notas": "Versão de teste da atualização pelo hub, sem mudanças em relação à v0.18.1."
 }
