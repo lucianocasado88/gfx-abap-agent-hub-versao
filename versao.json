@@ -1,6 +1,6 @@
 {
-  "versao": "v0.15.0",
-  "minima": "v0.13.2",
-  "url": "https://drive.google.com/drive/folders/1KffPpcXEW-5OEQ61CIGR0uC6fafRDKgF",
-  "notas": "Acesso fixo por ambiente no lugar das políticas: DEV com escrita total e igual no vsp e no arc-1 (o arc-1 deixa de ficar limitado ao $TMP), QAS, mandante de testes e perfil Funcional somente leitura com leitura de tabelas, PRD sempre fora, e auditoria de cada chamada. Carregar projeto existente pela pasta ou pelo link do git, com verificação e log. No modelo: abap-adt primeiro no DEV em qualquer release, código adaptado ao tipo de ambiente, campo mandante com MANDT, roteiro de testes e plano de cutover antes do QAS. Ativar o ambiente depois do teste de conexão passa a funcionar para quem não é administrador."
+  "versao": "v0.16.0",
+  "minima": "v0.15.0",
+  "url": "https://drive.google.com/drive/folders/1tACygf85tLsBxRAvvO2iqVgE9Mje5lpy",
+  "notas": "Consumo de tokens de IA por projeto, lido dos registros locais do Claude Code e do Codex, com tokens por modelo, branch e sessão, barras por dia e exportação CSV. Custo estimado pelo preço de tabela de cada modelo, em dólar e em reais pela PTAX do dia de uso (Banco Central), sem IOF nem spread. Tabela de preços dos modelos nas Configurações, que o administrador pode sobrescrever. A partir desta versão, cada release sobe a versão mínima para a versão anterior."
 }
