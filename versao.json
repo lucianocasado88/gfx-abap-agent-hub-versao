@@ -1,7 +1,7 @@
 {
-  "versao": "v0.18.2",
-  "minima": "v0.18.1",
-  "prazo": "2026-12-19",
-  "url": "https://drive.google.com/drive/folders/1ZQnrAU4K3WokZJ_5aufncA2g_nacV451",
-  "notas": "Versão de teste da atualização pelo hub, sem mudanças em relação à v0.18.1."
+  "versao": "v0.19.0",
+  "minima": "v0.18.2",
+  "prazo": "2026-12-20",
+  "url": "https://drive.google.com/drive/folders/1SqXvEJL6N20-1nHJPTxswiZ1ulMpdwkz",
+  "notas": "Cadastro do ambiente sem cliques: o hub fixa sozinho o certificado próprio do SAP na primeira detecção e confirma o SID lido da T000. Se o certificado ou o SID mudarem depois, o hub para e pede a conferência. O cartão do sistema SAP só mostra Tentar novamente quando algo falha."
 }
