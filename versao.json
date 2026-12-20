@@ -1,7 +1,7 @@
 {
-  "versao": "v0.20.0",
-  "minima": "v0.19.1",
+  "versao": "v0.21.0",
+  "minima": "v0.20.0",
   "prazo": "2026-12-22",
-  "url": "https://drive.google.com/drive/folders/1Y3JYRbLB7o69fG9W5L2Lf2wg-9VGE1IV",
-  "notas": "Atalho: em Configurações > Instalação, o hub cria o atalho com ícone (Aplicativos no macOS, menu Iniciar no Windows) e abre como um programa instalado. No Windows, o hub desbloqueia a própria pasta ao abrir, sem o passo de desbloquear o zip. Projeto de agentes: o repositório pode ser criado direto no Git interno da GFX, com o token pessoal do dev."
+  "url": "https://drive.google.com/drive/folders/1Fy9kGUbJe_mNE-7mlE7_cmYmPRsqK7BD",
+  "notas": "Git interno da GFX: o hub se conecta pelo login do próprio Git interno (Conectar), sem gerar nem colar token, e renova o acesso sozinho. Projeto que já existe: em Alterar, Mover cria o repositório no Git interno e o grava como origin. Sem o login configurado, a criação abre em Outro repositório."
 }
