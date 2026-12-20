@@ -1,7 +1,7 @@
 {
-  "versao": "v0.19.1",
-  "minima": "v0.19.0",
+  "versao": "v0.20.0",
+  "minima": "v0.19.1",
   "prazo": "2026-12-22",
-  "url": "https://drive.google.com/drive/folders/1pRWPSPgMxZ0N3hx1HLzvDYXIglHPHnc3",
-  "notas": "A detecção do sistema SAP roda só na primeira vez (ou até dar certo): abrir o hub, entrar no dia seguinte e religar os servidores não leem mais o SAP a cada início. Mudar a URL, o mandante, a credencial ou o certificado detecta de novo ao salvar."
+  "url": "https://drive.google.com/drive/folders/1Y3JYRbLB7o69fG9W5L2Lf2wg-9VGE1IV",
+  "notas": "Atalho: em Configurações > Instalação, o hub cria o atalho com ícone (Aplicativos no macOS, menu Iniciar no Windows) e abre como um programa instalado. No Windows, o hub desbloqueia a própria pasta ao abrir, sem o passo de desbloquear o zip. Projeto de agentes: o repositório pode ser criado direto no Git interno da GFX, com o token pessoal do dev."
 }
