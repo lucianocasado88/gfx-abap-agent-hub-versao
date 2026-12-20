@@ -1,7 +1,7 @@
 {
-  "versao": "v0.19.0",
-  "minima": "v0.18.2",
-  "prazo": "2026-12-20",
-  "url": "https://drive.google.com/drive/folders/1SqXvEJL6N20-1nHJPTxswiZ1ulMpdwkz",
-  "notas": "Cadastro do ambiente sem cliques: o hub fixa sozinho o certificado próprio do SAP na primeira detecção e confirma o SID lido da T000. Se o certificado ou o SID mudarem depois, o hub para e pede a conferência. O cartão do sistema SAP só mostra Tentar novamente quando algo falha."
+  "versao": "v0.19.1",
+  "minima": "v0.19.0",
+  "prazo": "2026-12-22",
+  "url": "https://drive.google.com/drive/folders/1pRWPSPgMxZ0N3hx1HLzvDYXIglHPHnc3",
+  "notas": "A detecção do sistema SAP roda só na primeira vez (ou até dar certo): abrir o hub, entrar no dia seguinte e religar os servidores não leem mais o SAP a cada início. Mudar a URL, o mandante, a credencial ou o certificado detecta de novo ao salvar."
 }
