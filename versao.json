@@ -1,7 +1,7 @@
 {
-  "versao": "v0.21.3",
-  "minima": "v0.21.2",
-  "prazo": "2026-12-22",
-  "url": "https://drive.google.com/drive/folders/1-bXFhKv8jJ3KmK3hwCqO9AeiOY0Mzrlj",
-  "notas": "Consumo de IA: projetos em pasta com acento no Mac passam a ser medidos, com o consumo anterior que ainda estiver nos registros. O hub lê os registros sozinho, ao abrir e a cada 6 horas. O consumo já lido continua ao trocar a pasta do projeto ou remover o projeto do hub."
+  "versao": "v0.21.4",
+  "minima": "v0.21.3",
+  "prazo": "2026-12-23",
+  "url": "https://drive.google.com/drive/folders/1ekXCIp7kXhcjotn0NSjRl_1WdZBvgbut",
+  "notas": "README dos projetos: mostra o que está sendo desenvolvido, a situação atual e uma tabela com o status de cada item, mantidos pelos agentes. Projetos que já existem recebem o README novo no Atualizar projeto; se o time tiver alterado o README, o texto fica e a tabela entra no fim. O guia dos agentes passa a docs/guia-dos-agentes.md."
 }
