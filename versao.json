@@ -1,7 +1,7 @@
 {
-  "versao": "v0.22.0",
-  "minima": "v0.21.4",
+  "versao": "v0.22.1",
+  "minima": "v0.22.0",
   "prazo": "2026-12-24",
-  "url": "https://drive.google.com/drive/folders/1NgLJrx7wqRgEyT3kqDka93U6lPphfQL_",
-  "notas": "Menu Projetos: os projetos de todos os clientes ficam num lugar só, fora da tela do cliente, com busca e situação. Perfil Funcional: cria o projeto de especificação sem conexão SAP, com repositório no Git interno da GFX, e usa os botões Enviar e Receber. Desenvolvedor: em Novo projeto, a opção Já tenho a EF recebe o link do git e gera a estrutura dos agentes no mesmo repositório, sem alterar a especificação; a conexão do DEV pode ser cadastrada ali mesmo. Agentes: o rascunho técnico do funcional é tratado como ponto de partida, a validar pelo ABAP, e não aparece no Word do cliente. Em teste: extensão Projetos GFX para o Claude no computador, na tela Conectar do Funcional."
+  "url": "https://drive.google.com/drive/folders/1NYid3Bd7aS5DOGXaysNN6_sL54kQgArD",
+  "notas": "Modelos de especificação e de processo atualizados para o Spec Kit Funcional 0.22.0. Funcionais: instalem o Spec Kit 0.22.0 antes de usar os projetos de especificação do hub. Novidades da v0.22: menu Projetos, com os projetos de todos os clientes num lugar só; perfil Funcional cria o projeto de especificação e usa Enviar e Receber; desenvolvedor gera a estrutura dos agentes a partir do link da EF, em Novo projeto > Já tenho a EF. Em teste: extensão Projetos GFX para o Claude no computador."
 }
